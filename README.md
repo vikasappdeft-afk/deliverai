@@ -64,6 +64,20 @@ Every hand-back waits for a person to accept it before the ticket moves on.
 
 </details>
 
+## Run it
+
+Node.js 22.6+, no dependencies. This repository holds the board, the agent step and the discovery estimate.
+
+```bash
+npm test
+```
+
+| Path | What it is |
+|---|---|
+| [`src/board.ts`](src/board.ts) | Tickets, roles, allowed moves and the human review rule |
+| [`src/agents.ts`](src/agents.ts) | One agent step: take the next ticket, do the work, hand it back for review |
+| [`src/discovery.ts`](src/discovery.ts) | Conversation to scope and an estimate, with checks and contingency in code |
+
 ---
 
 <div align="center">
