@@ -1,0 +1,9 @@
+{
+  "name": "deliverai",
+  "version": "0.8.0",
+  "description": "A shared delivery board where AI agents work beside engineers and people approve their output",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.6" },
+  "scripts": { "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts" }
+}
